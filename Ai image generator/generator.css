@@ -1,0 +1,109 @@
+/* importing google fonts  */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    font-family: "Roboto", sans-serif;
+    /* font-family: "Inter", sans-serif; */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(#8dc0d7,#ffffff);
+    padding: 15px;
+}
+:root{
+    --color-primary:#4791b4;
+    --color-primary-dark:#296b89;
+    --color-card:#ffffff;
+    --color-text:black;
+    --color-background:#d9f1fc;
+    --color-border:#91d0ee;
+    --color-gradient:linear-gradient(135deg,#1082b7, #34b1da);
+}
+.container{
+    width: 900px;
+    background: var(--color-card);
+    padding: 20px;
+    border-radius: 8px;
+    border-top:5px solid var(--color-primary);
+}
+/* Start Header  */
+.container header{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+.container header .logo-wrapper{
+    display: flex;
+    gap: 20px;
+
+}
+.container header .logo-wrapper .logo{
+    background-color: var(--color-primary-dark);
+    display: inline-block;
+    padding:10px;
+    border-radius: 10px;
+    color: var(--color-card); 
+    /* margin-right: 20px; */
+}
+.container header .theme-toggle{
+    padding: 10px;
+    border-radius: 50%;
+    border: none;
+}
+.container header .theme-toggle i{
+    color: var(--color-primary-dark);
+}
+/* End Header  */
+/* Start main-content  */
+.container .main-content form .prompt-container{
+    position: relative;   
+}
+.container .main-content form .prompt-container .prompt-input {
+    width: 100%;
+    height: 90px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 20px;
+    background-color: var(--color-background);
+    margin-bottom: 20px;
+    outline: none;
+}
+.container .main-content form .prompt-container .prompt-btn{
+    position: absolute;
+    bottom: 35px;
+    right: 15px;
+    border-radius: 50%;
+    color: var(--color-card);
+    background-color: var(--color-primary);
+    padding: 5px;
+    border: none;
+}
+.container .main-content form .prompt-actions{
+    display: flex;
+    justify-content: space-between;
+}
+.container .main-content form .prompt-actions .select-wrapper{
+    display: flex;
+    gap: 10px;
+}
+.container .main-content form .prompt-actions .select-wrapper .custom-select{
+    padding: 10px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background-color: var(--color-background);
+    font-size: 13px;
+}
+.container .main-content form .prompt-actions button{
+    border: none;
+    padding: 10px;
+    color: white;
+    background-color: var(--color-primary-dark);
+    border-radius: 10px;
+}
+/* End main-content */
